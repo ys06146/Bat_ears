@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "checked_at_utc": "2026-11-29T12:50:46Z",
+  "checked_at_utc": "2026-11-29T13:56:39Z",
   "main_sha": "03ef39d52bcb46ca6735d480b64b9443c9b097a1",
-  "exp_sha_before_run": "590c4d71fae2a582459de35e5a30ad55f8bc31bf",
+  "exp_sha_before_run": "9b140ec161b53d8effe2efcfc1d6fe61a7d35938",
   "report": "experiments/monitor-2026-11-15-1537.md",
   "github_files": [
     {
@@ -1475,8 +1475,8 @@
     "pending_bundles_unchanged": true,
     "pr_state": "open",
     "pr_draft": true,
-    "pr_updated_at": "2026-11-29T11:25:52Z",
-    "pr_head_sha": "590c4d71fae2a582459de35e5a30ad55f8bc31bf",
+    "pr_updated_at": "2026-11-29T12:50:52Z",
+    "pr_head_sha": "9b140ec161b53d8effe2efcfc1d6fe61a7d35938",
     "notification_sent": false
   }
 }
